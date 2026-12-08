@@ -84,11 +84,12 @@ modules:
   - name: wxWidgets
     sources:
       - type: archive
-        url: https://github.com/wxWidgets/wxWidgets/releases/download/v3.3.4/wxWidgets-3.3.4.tar.bz2
-        sha256: 815c16cafa4fcbfcf25c5c0a3418309c62257b8a3b6f91d85a1367a134f98c98
+        url: https://github.com/wxWidgets/wxWidgets/releases/download/v3.4.0-rc1/wxWidgets-3.4.0-rc1.tar.bz2
+        sha256: d2a16c22f090f81f88b24774a36f7125b41be95a9762ba631258870d7428bbaa
         x-checker-data:
           type: anitya
           project-id: 5150
+          stable-only: false
           url-template: https://github.com/wxWidgets/wxWidgets/releases/download/v$version/wxWidgets-$version.tar.bz2
 
   - name: cbindgen
