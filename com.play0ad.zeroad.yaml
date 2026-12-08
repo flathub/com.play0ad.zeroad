@@ -89,7 +89,6 @@ modules:
         x-checker-data:
           type: anitya
           project-id: 5150
-          stable-only: false
           url-template: https://github.com/wxWidgets/wxWidgets/releases/download/v$version/wxWidgets-$version.tar.bz2
 
   - name: cbindgen
