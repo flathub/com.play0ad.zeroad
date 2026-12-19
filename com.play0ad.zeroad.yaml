@@ -65,11 +65,11 @@ modules:
     sources:
       - type: archive
         sha256: b9a1e57233216c5f62572de6d628e73e910f50cdb71e9c0eb89b169ce154d256
-        url: https://miniupnp.tuxfamily.org/files/miniupnpc-2.3.5.tar.gz
+        url: http://miniupnp.free.fr/files/miniupnpc-2.3.5.tar.gz
         x-checker-data:
           type: anitya
           project-id: 1986
-          url-template: https://miniupnp.tuxfamily.org/files/miniupnpc-$version.tar.gz
+          url-template: http://miniupnp.free.fr/files/miniupnpc-$version.tar.gz
 
   - name: libsodium
     sources:
