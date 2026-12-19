@@ -5,8 +5,7 @@ runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.rust-stable
-  - org.freedesktop.Sdk.Extension.
-23
+  - org.freedesktop.Sdk.Extension.llvm23
 command: 0ad
 finish-args:
   - --socket=wayland
